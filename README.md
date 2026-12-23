@@ -8,7 +8,7 @@ This repository tracks my studies in digital circuits and Verilog for **ELTD10 �
 - **Labs** — Verilog modules and testbenches from the weekly lab sessions.
 - **Assignments** — the two graded projects of the course.
 
-Repository status: in progress. Labs 00 to 08 and both assignments are included; lab 08 only has the simulation so far, not the board setup.
+Repository status: in progress. Labs 00 to 08 and both assignments are included.
 
 ## Repository structure
 
