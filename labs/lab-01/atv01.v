@@ -1,4 +1,4 @@
-/* Lab 01: Módulo */
+/* Lab 01: atv01 */
 
 module atv01 (
   input a,

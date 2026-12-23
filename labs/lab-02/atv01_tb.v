@@ -1,8 +1,8 @@
-/* Atv. 01: Modulo Testbench */
+/* Lab 02: atv01 testbench */
 
 `timescale 1ns/1ps
 module atv01_tb;
-  // A entrada é definida como registro
+  // a entrada é definida como registro
   reg  [3:0] a_tb;
   wire [1:0] s_tb;
 

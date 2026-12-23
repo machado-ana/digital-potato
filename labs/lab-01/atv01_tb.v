@@ -1,4 +1,4 @@
-/* Lab 01: Testbench */
+/* Lab 01: atv01 */
 
 `timescale 1ns / 100ps
 module atv01_tb;
