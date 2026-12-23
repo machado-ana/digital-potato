@@ -1,7 +1,7 @@
 /* Lab 07: act04 - top */
 
 module top (
-  input  [0:0] s,
+  input  s,
   input  [3:0] a,
   input  [3:0] b,
   output [3:0] led,
