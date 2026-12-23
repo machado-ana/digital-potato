@@ -76,3 +76,12 @@ Pins for exercise 04, on the DE10-Lite board:
 - In `bcd_to_7seg`, the inputs go from `a` (most significant) to `d` (least significant).
 - For Teros HDL to draw the full schematic of `mux81`, paste `mux41c` and `mux21a` into the same file.
 - To simulate or program the board, follow the [flow from lesson 07](./lesson-07.md#simulation-and-synthesis).
+
+Related lab: [lab-07](../labs/lab-07/), with `mux21`, `mux24` and the display. It differs from exercise 04:
+
+| | Exercise 04 (this lesson) | Lab 07 |
+| :-- | :-- | :-- |
+| Second input | `sw[7:4]` | `sw[9:6]` |
+| Selection | `sw[8]` | `sw[4]` |
+| Decoder | `bcd_to_7seg`, digits 0 to 9 | `hex2ssd`, digits 0 to F |
+| Most significant input of the decoder | `a` | `d` |
