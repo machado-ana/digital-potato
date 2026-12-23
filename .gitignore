@@ -1,2 +1,8 @@
 *.pdf
 sim/
+.outputs/
+output_files/
+db/
+incremental_db/
+*.qpf
+*.qsf
