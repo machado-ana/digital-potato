@@ -1,27 +1,29 @@
-# Projeto de Simulação Verilog
+# Verilog Simulation Project
 
-Este projeto está organizado para manter os arquivos fonte, resultados de simulação e binários de compilação separados e organizados.
+This project keeps source files, simulation results and compiled binaries separate and organized.
 
-## Estrutura de Pastas
+## Folder structure
 
-Abaixo está a representação visual da hierarquia do projeto considerando um exemplo de um projeto de um inversor lógico:
+Example for a project with a logic inverter:
 
+```
+project/
+├── Makefile             # Automates compilation and simulation
+├── README               # Project documentation
+├── pins.tcl             # Quartus Prime project settings and pin assignment
+├── src/                 # Source code (input)
+│   ├── sources.f        # List of modules, one per line
+│   ├── inverter.v       # Main module
+│   └── inverter_tb.v    # Testbench
+├── sim/                 # Simulation results (output)
+│   └── inverter_tb.vcd  # Waveforms for GTKWave
+└── .outputs/            # Temporary binaries (hidden)
+    └── simulation.vvp   # File compiled by Icarus Verilog
+```
 
-projeto/
-├── Makefile            # Script de automação da compilação e simulação
-├── README.md           # Documentação do projeto
-├── setup_project.tcl   # Arquivo de configuração de projetos Quartus Prime
-├── src/                # Código-fonte (Input)
-│   ├── inversor.v      # Módulo principal
-│   └── inversor_tb.v   # Testbench
-├── sim/                # Resultados de Simulação (Output)
-│   └── inversor_tb.vcd # Formas de onda para o GTKWave
-└── .outputs/           # Binários Temporários (Hidden)
-    └── simulacao.vvp   # Arquivo compilado pelo Icarus Verilog
+## Project flow with Quartus
 
-
-# Fluxo de projeto com o quartus
-1. A pasta do projeto deve ter o mesmo nome do arquivo.v.
-2. O nome do módulo dentro do arquivo.v deve ser igual ao nome do arquivo.
-3. O arquivo setup_project.tcl deve ser configurado para realizar a pinagem da placa. Os pinos estão todos comentados e com os nomes padronizados do manual. Caso usem outros nomes de pinos, basta alterar.
-4. Apos rodar o comando make project, seram criados os arquivos de projeto projeto.qpf, projeto.qsf, e as pastas db, incremental_db e output_files na pasta raiz.
+1. The project folder must have the same name as the `.v` file.
+2. The module inside the `.v` file must have the same name as the file.
+3. Set the board pins in `pins.tcl`. All the pins are commented out and use the standard names from the manual. If you use other names, just change them.
+4. `make project` creates the project files `project.qpf` and `project.qsf`, and the folders `db`, `incremental_db` and `output_files`, in the root folder.

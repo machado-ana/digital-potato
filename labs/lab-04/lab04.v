@@ -1,4 +1,4 @@
-/* Lab. 04: módulo */
+/* Lab. 04: module */
 
 module lab04 (
   output wire out,

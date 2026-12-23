@@ -6,7 +6,7 @@ module ex01 (
 );
   wire n1, n2, n3, n4, n5;
 
-  // descricao com primitivas
+  // description with primitives
   xnor I1 (n1, a, b);
   and  I2 (n2, b, c);
   not  I3 (n3, c);
