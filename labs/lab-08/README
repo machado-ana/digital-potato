@@ -1,0 +1,29 @@
+# Verilog Simulation Project
+
+This project keeps source files, simulation results and compiled binaries separate and organized.
+
+## Folder structure
+
+Example for a project with a logic inverter:
+
+```
+project/
+├── Makefile             # Automates compilation and simulation
+├── README               # Project documentation
+├── pins.tcl             # Quartus Prime project settings and pin assignment
+├── src/                 # Source code (input)
+│   ├── sources.f        # List of modules, one per line
+│   ├── inverter.v       # Main module
+│   └── inverter_tb.v    # Testbench
+├── sim/                 # Simulation results (output)
+│   └── inverter_tb.vcd  # Waveforms for GTKWave
+└── .outputs/            # Temporary binaries (hidden)
+    └── simulation.vvp   # File compiled by Icarus Verilog
+```
+
+## Project flow with Quartus
+
+1. The project folder must have the same name as the `.v` file.
+2. The module inside the `.v` file must have the same name as the file.
+3. Set the board pins in `pins.tcl`. All the pins are commented out and use the standard names from the manual. If you use other names, just change them.
+4. `make project` creates the project files `project.qpf` and `project.qsf`, and the folders `db`, `incremental_db` and `output_files`, in the root folder.
