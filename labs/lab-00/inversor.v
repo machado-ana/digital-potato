@@ -1,4 +1,4 @@
-/* Lab 00: Modulo Inversor */
+/* Lab 00: inversor */
 
 module inversor (
   input wire a,
