@@ -8,7 +8,7 @@ This repository tracks my studies in digital circuits and Verilog for **ELTD10 �
 - **Labs** — Verilog modules and testbenches from the weekly lab sessions.
 - **Assignments** — the two graded projects of the course.
 
-Repository status: in progress. Labs 07 and 08 are still to be added.
+Repository status: in progress. Lab 08 is still to be added.
 
 ## Repository structure
 
@@ -22,7 +22,8 @@ digital-potato/
 │   ├── lab-03/                 # Circuits with primitives and data flow
 │   ├── lab-04/                 # 4-bit prime number detector
 │   ├── lab-05/                 # 1-bit and 3-bit adders
-│   └── lab-06/                 # Priority encoder and code converter
+│   ├── lab-06/                 # Priority encoder and code converter
+│   └── lab-07/                 # Multiplexers and hexadecimal 7-segment decoder
 ├── assignments/                # Graded assignments
 │   ├── assignment-01/          # Water tank pump control
 │   ├── assignment-02/          # Priority encoder with 7-segment display
@@ -47,10 +48,10 @@ Each module `name.v` has a testbench `name_tb.v`. In the labs, `act` is an activ
 | 06 | Karnaugh maps | [lesson-06](./notes/lesson-06.md) | [lab-04](./labs/lab-04/) |
 | 07 | Applied Karnaugh maps and hierarchical design | [lesson-07](./notes/lesson-07.md) | [lab-05](./labs/lab-05/) |
 | 08 | Encoders, decoders and code converters | [lesson-08](./notes/lesson-08.md) | [lab-06](./labs/lab-06/) |
-| 09 | Multiplexers | [lesson-09](./notes/lesson-09.md) | lab-07 (to do) |
+| 09 | Multiplexers | [lesson-09](./notes/lesson-09.md) | [lab-07](./labs/lab-07/) |
 | 10 | Demultiplexers | [lesson-10](./notes/lesson-10.md) | — |
 
-Lab 08 (4-bit comparator) is also to do.
+Lab 08 (4-bit comparator) is to do.
 
 ### Assignments
 
@@ -74,6 +75,13 @@ mkdir -p sim
 iverilog -o sim/simulation.vvp *.v
 vvp sim/simulation.vvp
 gtkwave sim/adder_3b_tb.vcd
+```
+
+Activity 04 of lab 07 is set up for the board, so it uses the Makefile:
+
+```bash
+cd labs/lab-07/act-04
+make view       # compile, simulate and open GTKWave
 ```
 
 ### Assignments
